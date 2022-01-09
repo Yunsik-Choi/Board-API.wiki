@@ -11,3 +11,6 @@
 
 ### Git Commit Message Convention
 [https://github.com/Yunsik-Choi/Barter-API/wiki/Git-Commit-Convention](https://github.com/Yunsik-Choi/Barter-API/wiki/Git-Commit-Convention)
+
+### 할일목록이란?
+[https://velog.io/@choiys0212/%ED%95%A0%EC%9D%BC%EB%AA%A9%EB%A1%9D](https://velog.io/@choiys0212/%ED%95%A0%EC%9D%BC%EB%AA%A9%EB%A1%9D)
