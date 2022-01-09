@@ -1,6 +1,6 @@
 # Labels
 Priority, Status, Type 세 종류의 Label이 존재한다.<br>
-링크 : [https://github.com/Yunsik-Choi/github-test-repo/labels](https://github.com/Yunsik-Choi/github-test-repo/labels)
+링크 : [https://github.com/Yunsik-Choi/Barter-API/labels](https://github.com/Yunsik-Choi/Barter-API/labels)
 
 ## Priority
 _Issue의 우선순위<br>_
