@@ -1,4 +1,4 @@
-Welcome to the Barter-API wiki!
+# Welcome to the Barter-API wiki!
 
 ### Projects Kanban Board 사용법
 [https://github.com/Yunsik-Choi/Barter-API/wiki/Projects-Kanban-Board-%EC%82%AC%EC%9A%A9%EB%B2%95](https://github.com/Yunsik-Choi/Barter-API/wiki/Projects-Kanban-Board-%EC%82%AC%EC%9A%A9%EB%B2%95)
