@@ -13,6 +13,7 @@
 * refactor : 코드 리펙토링
 * test : 테스트 코드, 리펙토링 테스트 코드 추가
 * chore : 빌드 업무 수정, 패키지 매니저 수정
+* build : 프로젝트 빌드, 의존성 추가, 빌드 툴 변경사항이 있는 경우
 
 ## 출처
 Git - 커밋 메세지 컨벤션 : [https://doublesprogramming.tistory.com/256](https://doublesprogramming.tistory.com/256)
